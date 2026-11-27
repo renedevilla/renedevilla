@@ -10,8 +10,9 @@
 
 ###
 
-<h2 align="left">📚 Cursando C</h2>
-<p align="left">Ciência da Computação - UDESC/Joinville  <br>
+<h2 align="left">📚 Formação</h2>
+<p align="left">2023-2024: Desenvolvimento de Sistemas - Senai/Joinville  <br>
+<p align="left">2025-Atual: Ciência da Computação - UDESC/Joinville  <br>
 
 ###
 
