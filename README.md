@@ -10,6 +10,11 @@
 
 ###
 
+<h2 align="left">📚 Cursando C</h2>
+<p align="left">Ciência da Computação - UDESC/Joinville  <br>
+
+###
+
 <h2 align="left">💻 Tecnologias</h2>
 
 ###
